@@ -1,0 +1,110 @@
+.register-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #0d1117, #161b22);
+}
+
+.register-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    background: rgba(22, 27, 34, 0.85);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.register-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.register-header h1 {
+    margin: 0 0 10px;
+    color: #ffffff;
+    font-size: 32px;
+}
+
+.register-header p {
+    margin: 0;
+    color: #8b949e;
+    line-height: 1.6;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    outline: none;
+    background: #0d1117;
+    color: #ffffff;
+    font-size: 15px;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input::placeholder {
+    color: #6e7681;
+}
+
+.form-group input:focus {
+    border-color: #58a6ff;
+}
+
+.register-button {
+    margin-top: 5px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #58a6ff;
+    color: #0d1117;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.register-button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.register-message {
+    margin: 20px 0 0;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.register-message.success {
+    color: #3fb950;
+    background: rgba(63, 185, 80, 0.1);
+}
+
+.register-message.error {
+    color: #f85149;
+    background: rgba(248, 81, 73, 0.1);
+}
