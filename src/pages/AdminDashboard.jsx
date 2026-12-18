@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "../css/AdminDashboard.css";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 function AdminDashboard() {
     const navigate = useNavigate();
@@ -51,10 +52,9 @@ setUser(loggedInUser);
 
     const fetchProperties = async () => {
         try {
-            const response = await fetch(
-                "http://localhost:5000/api/properties"
-            );
-
+           const response = await fetch(
+    `${API_URL}/api/properties`
+);
             const data = await response.json();
 
             console.log("PROPERTIES:", data);
@@ -77,8 +77,8 @@ setUser(loggedInUser);
         
 
         const url = isEditing
-            ? `http://localhost:5000/api/properties/${editingPropertyId}`
-            : "http://localhost:5000/api/properties";
+            ? `${API_URL}/api/properties/${editingPropertyId}`
+            : `${API_URL}/api/properties`;
 
         const response = await fetch(url, {
             method: isEditing ? "PUT" : "POST",
@@ -146,7 +146,7 @@ setUser(loggedInUser);
 
     try {
         const response = await fetch(
-            `http://localhost:5000/api/properties/${propertyId}`,
+            `${API_URL}/api/properties/${propertyId}`,
             {
                 method: "DELETE"
             }

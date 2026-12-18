@@ -2,6 +2,7 @@ import "../css/chatbot.css";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { IoArrowUp } from "react-icons/io5";
+import ReactMarkdown from "react-markdown";
 import {
   FaHome,
   FaCalendarAlt,
@@ -9,12 +10,14 @@ import {
   FaUserTie,
 } from "react-icons/fa";
 import { useState, useEffect, useRef } from "react";
+ const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 const Chatbot = () => {
   const [message, setMessage] = useState("");
   const [messages, setMessages] = useState([]);
   const [isTyping, setIsTyping] = useState(false);
   const [sessionId] = useState(() => crypto.randomUUID());
+
 
   const bottomRef = useRef(null);
   const handleKeyDown = (e) => {
@@ -83,7 +86,7 @@ const Chatbot = () => {
     setIsTyping(true);
 
     try {
-        const response = await fetch("http://localhost:5000/api/chat", {
+        const response = await fetch(`${API_URL}/api/chat`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
@@ -209,7 +212,7 @@ useEffect(() => {
             className={`message ${msg.sender}`}
         >
 
-          {msg.content}
+        <ReactMarkdown>{msg.content}</ReactMarkdown>
 
         </div>
 

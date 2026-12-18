@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "../css/register.css";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 function Register() {
     const navigate = useNavigate();
@@ -27,7 +28,7 @@ function Register() {
         setError(false);
 
         try {
-            const response = await fetch("http://localhost:5000/api/register", {
+            const response = await fetch(`${API_URL}/api/register`, {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
