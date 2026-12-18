@@ -16,15 +16,11 @@ function Home() {
           </span>
 
           <h2>
-            Revolutionize Customer Support
-            With Intelligent AI Solutions
+            Smarter Property Enquiries. Powered by AI.
           </h2>
 
           <p>
-            Empower your business with an AI chatbot
-            that delivers instant responses,
-            improves customer satisfaction,
-            and boosts operational efficiency.
+          Help customers discover properties, get instant answers to their enquiries, and find the right home with an AI-powered real estate assistant.
           </p>
 
           <div className="hero-buttons">
@@ -76,19 +72,19 @@ function Home() {
 
       <div className="chat-bubble ai">
 
-        Hello 👋 How may I assist you today?
+       Hello 👋 How can I help you find the right property today?
 
       </div>
 
       <div className="chat-bubble user">
 
-        I'd like to know your delivery rates.
+       I'd like to know about available properties.
 
       </div>
 
       <div className="chat-bubble ai">
 
-        Delivery starts from ₦1500 depending on location.
+       Sure! I can help you find available properties by location, type, price, bedrooms, and other details.
 
       </div>
 
